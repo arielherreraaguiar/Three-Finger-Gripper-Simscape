@@ -22,12 +22,12 @@ Implement Simscape Multibody blocks in Simulink to run an inverse kinematics sim
 ---
 
 ## 🖼️ Figures
-- Simulink model: ![Simulink model](images/simulink_model.png)  
-- 3D trajectory: ![3D trajectory](images/trajectory_3d.png)  
-- Position X vs Time: ![X vs Time](images/pos_x_vs_time.png)  
-- Position Y vs Time: ![Y vs Time](images/pos_y_vs_time.png)  
-- Position Z vs Time: ![Z vs Time](images/pos_z_vs_time.png)  
-- Gripper motion simulation: ![Gripper](images/Motion.mp4)  
+- Simulink model: <img src="images/simulink_model.png" alt="Simulink model" width="50%"/>  
+- 3D trajectory: <img src="images/trajectory_3d.png" alt="3D trajectory" width="50%"/>  
+- Position X vs Time: <img src="images/pos_x_vs_time.png" alt="X vs Time" width="50%"/>  
+- Position Y vs Time: <img src="images/pos_y_vs_time.png" alt="Y vs Time" width="50%"/>  
+- Position Z vs Time: <img src="images/pos_z_vs_time.png" alt="Z vs Time" width="50%"/>  
+- Gripper motion simulation: [▶️ Watch Motion Video](images/Motion.mp4)  
 
 ---
 
@@ -41,7 +41,7 @@ Implement Simscape Multibody blocks in Simulink to run an inverse kinematics sim
 
 ## ▶️ How to run
 1. Open MATLAB and add this folder (and subfolders) to your path.  
-2. Open `Assem1_v3.slx` (ensure Simscape Multibody is installed). 
+2. Open `Assem1_v3.slx` (ensure Simscape Multibody is installed).  
 3. Run the **data initialization scripts** to load parameters into the workspace:  
    ```matlab
    run('Assem1_v3_DataFile.m')
