@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="06/18/24||20:55:43" using="Simscape Multibody Link Version 7.4" from="SolidWorks 31.0.1"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Assem1" uid="Assem1" version="1841">
+<AssemblyFile name="Assem1.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Housing.stp-1" uid="Housing.stp-1" grounded="true" entityUid="Housing.stp*:*Default">
+<Transform>
+<Rotation>6.9829626776862667e-15 1 -6.9829626776862667e-15 0 6.9829626776862667e-15 1 1 -6.9829626776862667e-15 0</Rotation>
+<Translation>0.0023300342627805724 -0.08430377439281235 0.0010399721063574419</Translation>
+</Transform>
+</Instance>
+<Instance name="Gear.stp-1" uid="Gear.stp-1" entityUid="Gear.stp*:*Default">
+<Transform>
+<Rotation>-0.016426248867148691 -0.86602540378444659 -0.49973010550510233 0.99946021101023241 -3.615163723935666e-15 -0.032852497734292052 0.028451097615666096 -0.49999999999998651 0.86555793280662474</Rotation>
+<Translation>-0.028552603865978743 0.025931385687692633 0.054530270417124826</Translation>
+</Transform>
+</Instance>
+<Instance name="Gear.stp-2" uid="Gear.stp-2" entityUid="Gear.stp*:*Default">
+<Transform>
+<Rotation>-0.016426248867153704 0.86602540378443316 -0.49973010550512542 0.99946021101023241 8.5039554404529981e-15 -0.032852497734292059 -0.028451097615663209 -0.50000000000000944 -0.86555793280661142</Rotation>
+<Translation>-0.028552603865973081 0.025931385687692633 -0.052450326204413228</Translation>
+</Transform>
+</Instance>
+<Instance name="Gear.stp-3" uid="Gear.stp-3" entityUid="Gear.stp*:*Default">
+<Transform>
+<Rotation>0.032852497734281588 6.3282712403633923e-15 0.99946021101023264 0.99946021101023286 2.4322593486193297e-15 -0.032852497734281588 -2.6645352591003757e-15 1 -6.4948046940571658e-15</Rotation>
+<Translation>0.064095310520291479 0.025931385687693279 0.0010399721063611457</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Housing.stp-1</Uid>
+</InstancePath>
+<Position>0.035173582436552206 -0.00067756813566417599 0.111252996165309</Position>
+<Axis>-0.49999999999999217 -0.86602540378444326 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Gear.stp-1</Uid>
+</InstancePath>
+<Position>0 0.04452691193458122 -0.030981999999999999</Position>
+<Axis>0 -1.0000000000000002 2.7755575615628914e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Housing.stp-1</Uid>
+</InstancePath>
+<Position>0.020673582436552502 -0.025792304845412999 0.111252996165309</Position>
+<Axis>0.50000000000011324 0.86602540378437332 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Gear.stp-1</Uid>
+</InstancePath>
+<Position>-0.0064700982943802533 0.012000000000000012 -0.033653671398405485</Position>
+<Axis>0 1.0000000000000002 -2.7755575615628914e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Gear.stp" uid="Gear.stp*:*Default" version="115">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Gear.stp.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.064477298287545295</Mass>
+<CenterOfMass>0.0036243363028025093 -5.2017671693082678e-07 -0.0022845229805680406</CenterOfMass>
+<Inertia>7.7447530931980474e-05 8.8030813468651986e-05 1.8043009118404125e-05 -4.9208237272792434e-10 -1.7188085965492986e-05 2.8527749103660021e-10</Inertia>
+</MassProperties>
+<GeometryFile name="Gear.stp_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.74901960784313726" g="0.74901960784313726" b="0.74901960784313726" a="1"/>
+<Diffuse r="0.74901960784313726" g="0.74901960784313726" b="0.74901960784313726" a="1"/>
+<Specular r="0.37450980392156863" g="0.37450980392156863" b="0.37450980392156863" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Housing.stp" uid="Housing.stp*:*Default" version="115">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Housing.stp.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.052616853195837879</Mass>
+<CenterOfMass>2.647958106389994e-05 -1.5539746254407679e-05 0.071187299512971591</CenterOfMass>
+<Inertia>3.8435596983263307e-05 3.8446607120505058e-05 3.2636015474719661e-05 1.9644118203522421e-09 -4.2771238641636893e-09 1.1505928099049809e-08</Inertia>
+</MassProperties>
+<GeometryFile name="Housing.stp_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.74901960784313726" g="0.74901960784313726" b="0.74901960784313726" a="1"/>
+<Diffuse r="0.74901960784313726" g="0.74901960784313726" b="0.74901960784313726" a="1"/>
+<Specular r="0.37450980392156863" g="0.37450980392156863" b="0.37450980392156863" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
