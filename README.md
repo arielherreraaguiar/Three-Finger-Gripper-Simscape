@@ -40,7 +40,7 @@ Implement Simscape Multibody blocks in Simulink to run an inverse kinematics sim
 
 <video src="images/Motion.mp4" controls width="50%"></video>
 
-<a href="images/Motion.mp4">download it here</a>.
+<a href="images/Motion.mp4">Download it here</a>.
 </details>
 
 ---
