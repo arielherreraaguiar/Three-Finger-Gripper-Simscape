@@ -34,7 +34,14 @@ Implement Simscape Multibody blocks in Simulink to run an inverse kinematics sim
 <img src="images/pos_y_vs_time.png" alt="Y vs Time" width="50%"/>  
 - Position Z vs Time:
 <img src="images/pos_z_vs_time.png" alt="Z vs Time" width="50%"/>  
-- Gripper motion simulation: [▶️ Watch Motion Video](images/Motion.mp4)  
+
+<details>
+<summary>▶️ Gripper motion simulation (MP4)</summary>
+
+<video src="images/Motion.mp4" controls width="50%"></video>
+
+If the embedded video doesn't load on GitHub, <a href="images/Motion.mp4">download it here</a>.
+</details>
 
 ---
 
